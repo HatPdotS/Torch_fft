@@ -1,0 +1,18 @@
+# Requirements for torch_fft_package
+
+# Core dependencies
+torch>=1.9.0
+numpy>=1.20.0
+gemmi>=0.5.0
+
+# Development dependencies (install with pip install -e .[dev])
+# pytest>=6.0
+# pytest-cov
+# black
+# flake8
+# mypy
+# sphinx
+# sphinx-rtd-theme
+
+# Note: SFC_Torch is also required but not available on PyPI
+# Install separately from source
